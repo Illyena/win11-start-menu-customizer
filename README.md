@@ -2,6 +2,8 @@
 
 A simple trick to change an app's category in the **Windows 11 Start Menu → All → Category** using Registry Editor.
 
+![Preview](assets/preview.png)
+
 ## Category IDs
 
 | ID | Category |
