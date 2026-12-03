@@ -9,15 +9,39 @@ A simple trick to change an app's category in the **Windows 11 Start Menu → Al
 | ID | Category |
 |---:|---|
 | `0` | No Category |
-| `7` | Creativity |
+| `1` | Accessibility |
+| `2` | Productivity |
+| `3` | Entertainment.Games |
+| `4` | Lifestyle.Travel |
+| `5` | Productivity |
+| `6` | Creativity [Files] |
+| `7` | Creativity [Capture] |
 | `8` | Social |
-| `9` | System Apps |
-| `13` | Appearance |
-| `15` | Developer |
-| `16` | Games |
-| `17` | Music |
+| `9` | Utilities & Tools |
+| `10` | Kids & Family |
+| `11` | Lifestyle.Medical |
+| `12` | Lifestyle.Health & Fitness |
+| `13` | Productivity |
+| `14` | Information & Reading |
+| `15` | Developer Tools|
+| `16` | Entertainment |
+| `17` | Entertainment.Music |
+| `18` | Lifestyle.Personal Finance |
+| `19` | Education |
+| `20` | Bussiness |
+| `21` | Information & Reading |
+| `22` | Creativity [Photo Editing] |
+| `23` | Creativity [Video Editing] |
+| `24` | Information & Reading |
+| `25` | Information & Reading |
+| `26` | Entertainment.Sports |
+| `27` | Lifestyle |
+| `28` | Lifestyle.Shopping |
+| `29` | Lifestyle.Food & Dining |
+| `30` | Creativity |
+| `31` | Information & Reading |
 
-> These IDs were found on Windows 11. They may be different on other Windows versions or builds.
+> These IDs were found on ```Windows 11 ver 26H2 (OS Build 26300.9974)```. They may be different on other Windows versions or builds.
 
 ## How to Change an App's Category
 
